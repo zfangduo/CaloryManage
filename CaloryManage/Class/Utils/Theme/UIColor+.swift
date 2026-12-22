@@ -48,11 +48,24 @@ nonisolated extension UIColor {
     static let divider = UIColor(light: 0xEEEEEE, dark: 0x2C2C2E)
 
     static let success = UIColor(hex: 0x22C55E)
+    /// 超支、低置信等提示一律用琥珀，不用红色
     static let warning = UIColor(hex: 0xF59E0B)
+    /// 仅用于删除等破坏性操作，不用于数字评判
     static let danger = UIColor(hex: 0xEF4444)
 
     // 三大营养素
-    static let carbs = UIColor(hex: 0x3B82F6)
-    static let protein = UIColor(hex: 0xF97316)
-    static let fat = UIColor(hex: 0xEAB308)
+    static let protein = UIColor(hex: 0x3B82F6)
+    static let carbs = UIColor(hex: 0xF59E0B)
+    static let fat = UIColor(hex: 0xFB7185)
+
+    // Apple 活动圆环
+    static let ringMove = UIColor(hex: 0xFA114F)
+    static let ringExercise = UIColor(hex: 0x92E82A)
+    static let ringStand = UIColor(hex: 0x1EEAEF)
+
+    /// 主 CTA 反色胶囊：浅色模式黑底白字，深色模式白底黑字
+    static let ctaBackground = UIColor(light: 0x111111, dark: 0xFFFFFF)
+    static let ctaForeground = UIColor(light: 0xFFFFFF, dark: 0x111111)
+    /// 卡片内二级填充（选项卡未选中、输入框底色）
+    static let fillSecondary = UIColor(light: 0xF1F2F4, dark: 0x2C2C2E)
 }

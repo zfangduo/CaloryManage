@@ -16,7 +16,7 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         ScreenUtil.shared.configure(designSize: CGSize(width: 375, height: 812), screen: windowScene.screen)
 
         let window = UIWindow(windowScene: windowScene)
-        window.rootViewController = MainTabBarController()
+        window.rootViewController = AppRoot.makeInitialController()
         window.makeKeyAndVisible()
         self.window = window
     }

@@ -28,4 +28,9 @@ extension UIFont {
 
     /// 数字字体（SF Rounded）
     static func number(_ size: CGFloat, weight: Weight = .bold) -> UIFont { app(size, weight: weight, design: .rounded) }
+
+    /// 等宽数字，热量 / 克数等需要对齐的数字统一使用
+    static func digits(_ size: CGFloat, weight: Weight = .semibold) -> UIFont {
+        UIFont.monospacedDigitSystemFont(ofSize: size.sp, weight: weight)
+    }
 }

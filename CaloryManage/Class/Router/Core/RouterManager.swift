@@ -100,9 +100,10 @@ struct RouterManager {
             vc.hidesBottomBarWhenPushed = true
             FFRouterNavigation.push(vc, animated: true)
             
-        case .present:
+        case .present(let style):
             // Present 方式：模态展示，包装在 BaseNavigationController 中
             let navController = BaseNavigationController(rootViewController: vc)
+            navController.modalPresentationStyle = style
             FFRouterNavigation.present(navController, animated: true, completion: nil)
         }
     }
