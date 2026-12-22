@@ -1,0 +1,6 @@
+framework module Pods_CaloryManage {
+  umbrella header "Pods-CaloryManage-umbrella.h"
+
+  export *
+  module * { export * }
+}
